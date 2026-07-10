@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local virtual environments
+ragas-bedrock/
+ragas-env/
+.venv/
+venv/
+env/
+
+# Generated evaluation artifacts
+evaluation_dataset*.json
+reports/*.csv
+reports/*.html
+Commerce_RAGAS_Report.html
+
+# Internal/reference documents
+docs/
+
+# Editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

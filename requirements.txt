@@ -1,0 +1,7 @@
+pandas
+requests
+python-dotenv
+datasets
+ragas
+langchain-aws
+boto3
